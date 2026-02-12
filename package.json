@@ -1,8 +1,11 @@
 {
-  "name": "mcp-try",
+  "name": "@iflow-mcp/pranav-deshmukh-blender-mcp",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "bin": {
+    "iflow-mcp-pranav-deshmukh-blender-mcp": "./index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
